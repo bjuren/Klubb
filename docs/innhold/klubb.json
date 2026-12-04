@@ -1,0 +1,88 @@
+{
+  "_hjelp": "Fakta om klubben. Tekst i [hakeparenteser] er plassholdere og vises med gul markering på nettsiden til de er byttet ut.",
+  "navn": "Årdal Dartklubb",
+  "kortnavn": "ADK",
+  "slagord": "Darts i Årdal – for nybegynnere og rutinerte",
+  "intro": "Vi er en dartklubb i Årdal i indre Sogn. Vi har faste klubbkvelder, internturneringer med statistikk på nettbrett, og vi arrangerer Årdal Open. Alle er velkomne, også deg som aldri har kastet før.",
+  "lokale": {
+    "navn": "[Navn på klubblokalet]",
+    "adresse": "[Gateadresse], [postnummer] [sted]",
+    "beskrivelse": "[Kort om lokalet, f.eks. antall brett, parkering og inngang]",
+    "kartlenke": ""
+  },
+  "spillekvelder": [
+    {
+      "dag": "[Ukedag]",
+      "tid": "[19:00–22:00]",
+      "hva": "Klubbkveld – åpen for alle, også nye"
+    }
+  ],
+  "kontakt": {
+    "epost": "[post@klubbens-epost.no]",
+    "telefon": "",
+    "facebook": "",
+    "instagram": ""
+  },
+  "kontingent": [
+    {
+      "hva": "Seniormedlem",
+      "pris": "[kr per år]"
+    },
+    {
+      "hva": "Junior (under 18 år)",
+      "pris": "[kr per år]"
+    },
+    {
+      "hva": "Prøvekveld",
+      "pris": "Gratis"
+    }
+  ],
+  "betaling": "[Vipps-nummer eller kontonummer for kontingent]",
+  "styre": [
+    {
+      "rolle": "Leder",
+      "navn": "[Navn]"
+    },
+    {
+      "rolle": "Nestleder",
+      "navn": "[Navn]"
+    },
+    {
+      "rolle": "Kasserer",
+      "navn": "[Navn]"
+    },
+    {
+      "rolle": "Styremedlem",
+      "navn": "[Navn]"
+    }
+  ],
+  "ardalOpen": {
+    "tekst": "Årdal Open er klubbens åpne turnering, med spillere fra hele regionen. Kampene strømmes direkte, så du kan følge med selv om du ikke er i hallen.",
+    "strommelenke": "",
+    "dato": "[Dato for neste Årdal Open]"
+  },
+  "lenker": [
+    {
+      "tekst": "Norges Dartsforbund",
+      "url": "https://norgesdartsforbund.no"
+    }
+  ],
+  "faq": [
+    {
+      "sporsmal": "Må jeg ha egne piler?",
+      "svar": "[Nei. Klubben har piler du kan låne.] Mange kjøper egne etter hvert, og vi gir gjerne råd om hva som passer deg."
+    },
+    {
+      "sporsmal": "Er det aldersgrense?",
+      "svar": "[Barn og unge er velkomne sammen med en voksen.] Ta kontakt på forhånd, så legger vi til rette."
+    },
+    {
+      "sporsmal": "Hvordan fungerer internturneringene?",
+      "svar": "Først spilles gruppespill. Deretter spiller alle Monrad, der vinnere møter vinnere og tapere møter tapere, så alle får kamper hele dagen. Scoren tastes på nettbrett ved brettet, og statistikken din havner under Resultater."
+    },
+    {
+      "sporsmal": "Hva er 501?",
+      "svar": "Hver spiller starter på 501 poeng og trekker fra det de kaster, tre piler om gangen. Den som først kommer ned på nøyaktig null, og avslutter på en dobbel, vinner leggen."
+    }
+  ]
+}

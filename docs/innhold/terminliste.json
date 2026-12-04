@@ -1,0 +1,18 @@
+{
+  "_hjelp": "Terminlisten. Én linje per arrangement. type: klubbkveld | internturnering | ardal-open | ekstern. Dato som ÅÅÅÅ-MM-DD. sluttdato bare ved flere dager. Fjern \"eksempel\": true når datoen er bekreftet.",
+  "arrangementer": [
+    { "id": "julecup-2026", "navn": "Julecup", "type": "internturnering", "dato": "2026-12-12", "tid": "12:00", "sted": "Klubblokalet", "info": "501, gruppespill og Monrad. Alle spiller til siste kast. Påmelding i lokalet fra 11:30.", "eksempel": true },
+    { "id": "romjul-2026", "navn": "Romjulsdart", "type": "klubbkveld", "dato": "2026-12-28", "tid": "18:00", "sted": "Klubblokalet", "info": "Uformell kveld i romjula. Ta med familie og venner.", "eksempel": true },
+    { "id": "mnd-jan-2027", "navn": "Månedscup januar", "type": "internturnering", "dato": "2027-01-23", "tid": "12:00", "sted": "Klubblokalet", "info": "Teller i klubbrankingen.", "eksempel": true },
+    { "id": "mnd-feb-2027", "navn": "Månedscup februar", "type": "internturnering", "dato": "2027-02-20", "tid": "12:00", "sted": "Klubblokalet", "info": "Teller i klubbrankingen.", "eksempel": true },
+    { "id": "nybegynner-2027", "navn": "Nybegynnerkveld", "type": "klubbkveld", "dato": "2027-03-04", "tid": "18:30", "sted": "Klubblokalet", "info": "Lån piler, lær reglene og prøv deg på en kamp. Gratis.", "eksempel": true },
+    { "id": "mnd-mar-2027", "navn": "Månedscup mars", "type": "internturnering", "dato": "2027-03-20", "tid": "12:00", "sted": "Klubblokalet", "info": "Teller i klubbrankingen.", "eksempel": true },
+    { "id": "km-2027", "navn": "Klubbmesterskap 2027", "type": "internturnering", "dato": "2027-04-24", "tid": "11:00", "sted": "Klubblokalet", "info": "Årets viktigste internturnering. Klubbmesteren får navnet sitt på vandrepokalen.", "eksempel": true },
+    { "id": "ndf-eksempel-2027", "navn": "[NDF-arrangement, se terminlisten til NDF]", "type": "ekstern", "dato": "2027-05-15", "sluttdato": "2027-05-16", "sted": "[Sted]", "info": "Klubben samler påmelding og kjører sammen.", "lenke": "https://norgesdartsforbund.no", "eksempel": true },
+    { "id": "ardal-open-2027", "navn": "Årdal Open 2027", "type": "ardal-open", "dato": "2027-06-12", "sluttdato": "2027-06-13", "tid": "10:00", "sted": "[Hall]", "info": "Åpen turnering for alle. Strømmes direkte.", "pamelding": "", "eksempel": true },
+    { "id": "mnd-sep-2027", "navn": "Månedscup september", "type": "internturnering", "dato": "2027-09-18", "tid": "12:00", "sted": "Klubblokalet", "info": "Sesongstart etter sommeren.", "eksempel": true },
+    { "id": "mnd-okt-2027", "navn": "Månedscup oktober", "type": "internturnering", "dato": "2027-10-23", "tid": "12:00", "sted": "Klubblokalet", "info": "Teller i klubbrankingen.", "eksempel": true },
+    { "id": "mnd-nov-2027", "navn": "Månedscup november", "type": "internturnering", "dato": "2027-11-20", "tid": "12:00", "sted": "Klubblokalet", "info": "Teller i klubbrankingen.", "eksempel": true },
+    { "id": "julecup-2027", "navn": "Julecup 2027", "type": "internturnering", "dato": "2027-12-11", "tid": "12:00", "sted": "Klubblokalet", "info": "Sesongavslutning med premieutdeling for klubbrankingen.", "eksempel": true }
+  ]
+}

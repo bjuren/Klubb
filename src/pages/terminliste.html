@@ -1,0 +1,36 @@
+<!-- title: Terminliste – Årdal Dartklubb | page: calendar | nav: terminliste | desc: Klubbkvelder, internturneringer, Årdal Open og eksterne turneringer. -->
+<div class="page-head">
+  <div class="wrap">
+    <h1>Terminliste</h1>
+    <p>Klubbkvelder, internturneringer, Årdal Open og turneringer vi reiser på. Abonner, så kommer alt rett inn i kalenderen på telefonen.</p>
+  </div>
+</div>
+<div class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="subscribe-box">
+      <div>
+        <h2>Abonner på terminlisten</h2>
+        <p>Legg terminlisten i kalenderen din én gang. Endringer og nye arrangementer kommer da automatisk.</p>
+      </div>
+      <div class="subscribe-actions">
+        <a class="btn btn-primary" href="kalender.ics" data-webcal>Abonner (iPhone/Mac)</a>
+        <a class="btn btn-secondary" href="#" data-gcal>Legg til i Google Kalender</a>
+        <button class="btn btn-secondary" type="button" data-copy-ics>Kopier lenke</button>
+      </div>
+    </div>
+    <form class="filters" id="cal-filters" role="search" aria-label="Filtrer terminlisten">
+      <fieldset class="chips">
+        <legend>Vis</legend>
+        <label class="chip"><input type="checkbox" name="type" value="internturnering" checked><span>Internturneringer</span></label>
+        <label class="chip"><input type="checkbox" name="type" value="klubbkveld" checked><span>Klubbkvelder</span></label>
+        <label class="chip"><input type="checkbox" name="type" value="ardal-open" checked><span>Årdal Open</span></label>
+        <label class="chip"><input type="checkbox" name="type" value="ekstern" checked><span>Eksterne</span></label>
+      </fieldset>
+      <div class="field"><label for="cal-q">Søk</label><input type="search" id="cal-q" placeholder="Navn eller sted"></div>
+      <label class="check"><input type="checkbox" id="cal-past"> Vis tidligere</label>
+    </form>
+    <p class="result-count" id="cal-count" aria-live="polite"></p>
+    <div id="cal-list"></div>
+    <p class="muted-note">Faste klubbkvelder står ikke i listen. Se <a href="bli-med.html">Bli med</a>.</p>
+  </div>
+</div>

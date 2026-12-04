@@ -1,0 +1,19 @@
+{
+  "_hjelp": "Nyheter, nyeste først. Avsnitt i tekst skilles med en tom linje (\\n\\n). bilde er valgfritt (filnavn i docs/bilder/).",
+  "nyheter": [
+    {
+      "id": "ny-nettside",
+      "dato": "2026-12-05",
+      "tittel": "Klubben har fått ny nettside",
+      "ingress": "Her finner du terminlisten, resultater fra internturneringene og alt du trenger for å bli med.",
+      "tekst": "Velkommen til den nye nettsiden til Årdal Dartklubb!\n\nI terminlisten ser du alle klubbkvelder og turneringer. Trykk «Abonner» for å få dem rett inn i kalenderen på telefonen, så oppdateres de automatisk når vi legger til noe nytt.\n\nUnder Resultater kommer plasseringer og statistikk fra internturneringene: snitt, 180-ere, høyeste utgang og klubbrankingen."
+    },
+    {
+      "id": "nettbrett-scoring",
+      "dato": "2026-12-04",
+      "tittel": "Nå taster vi score på nettbrett",
+      "ingress": "Internturneringene kjøres nå med nettbrett ved hvert brett, og statistikken lagres automatisk.",
+      "tekst": "Klubben har tatt i bruk et eget scoringssystem på nettbrett. Hvert brett har sitt eget nettbrett, og appen velger selv neste kamp. Den sørger også for at ingen må vente unødvendig.\n\nFor hver spiller lagres 3-pils snitt, snitt på de første 9 pilene, antall 100+, 140+ og 180, beste leg og høyeste utgang. Etter turneringen kan du se tallene dine her på nettsiden."
+    }
+  ]
+}

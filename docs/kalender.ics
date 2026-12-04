@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Årdal Dartklubb//Terminliste//NO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Årdal Dartklubb
+X-WR-TIMEZONE:Europe/Oslo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:julecup-2026@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;TZID=Europe/Oslo:20261212T120000
+DTEND;TZID=Europe/Oslo:20261212T160000
+SUMMARY:Julecup
+LOCATION:Klubblokalet
+DESCRIPTION:501\, gruppespill og Monrad. Alle spiller til siste kast. Påmelding i lokalet fra 11:30.
+END:VEVENT
+BEGIN:VEVENT
+UID:romjul-2026@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;TZID=Europe/Oslo:20261228T180000
+DTEND;TZID=Europe/Oslo:20261228T220000
+SUMMARY:Romjulsdart
+LOCATION:Klubblokalet
+DESCRIPTION:Uformell kveld i romjula. Ta med familie og venner.
+END:VEVENT
+BEGIN:VEVENT
+UID:mnd-jan-2027@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;TZID=Europe/Oslo:20270123T120000
+DTEND;TZID=Europe/Oslo:20270123T160000
+SUMMARY:Månedscup januar
+LOCATION:Klubblokalet
+DESCRIPTION:Teller i klubbrankingen.
+END:VEVENT
+BEGIN:VEVENT
+UID:mnd-feb-2027@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;TZID=Europe/Oslo:20270220T120000
+DTEND;TZID=Europe/Oslo:20270220T160000
+SUMMARY:Månedscup februar
+LOCATION:Klubblokalet
+DESCRIPTION:Teller i klubbrankingen.
+END:VEVENT
+BEGIN:VEVENT
+UID:nybegynner-2027@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;TZID=Europe/Oslo:20270304T183000
+DTEND;TZID=Europe/Oslo:20270304T223000
+SUMMARY:Nybegynnerkveld
+LOCATION:Klubblokalet
+DESCRIPTION:Lån piler\, lær reglene og prøv deg på en kamp. Gratis.
+END:VEVENT
+BEGIN:VEVENT
+UID:mnd-mar-2027@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;TZID=Europe/Oslo:20270320T120000
+DTEND;TZID=Europe/Oslo:20270320T160000
+SUMMARY:Månedscup mars
+LOCATION:Klubblokalet
+DESCRIPTION:Teller i klubbrankingen.
+END:VEVENT
+BEGIN:VEVENT
+UID:km-2027@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;TZID=Europe/Oslo:20270424T110000
+DTEND;TZID=Europe/Oslo:20270424T150000
+SUMMARY:Klubbmesterskap 2027
+LOCATION:Klubblokalet
+DESCRIPTION:Årets viktigste internturnering. Klubbmesteren får navnet sitt på vandrepokalen.
+END:VEVENT
+BEGIN:VEVENT
+UID:ndf-eksempel-2027@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:[NDF-arrangement\, se terminlisten til NDF]
+LOCATION:[Sted]
+DESCRIPTION:Klubben samler påmelding og kjører sammen.
+END:VEVENT
+BEGIN:VEVENT
+UID:ardal-open-2027@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:Årdal Open 2027
+LOCATION:[Hall]
+DESCRIPTION:Åpen turnering for alle. Strømmes direkte.
+END:VEVENT
+BEGIN:VEVENT
+UID:mnd-sep-2027@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;TZID=Europe/Oslo:20270918T120000
+DTEND;TZID=Europe/Oslo:20270918T160000
+SUMMARY:Månedscup september
+LOCATION:Klubblokalet
+DESCRIPTION:Sesongstart etter sommeren.
+END:VEVENT
+BEGIN:VEVENT
+UID:mnd-okt-2027@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;TZID=Europe/Oslo:20271023T120000
+DTEND;TZID=Europe/Oslo:20271023T160000
+SUMMARY:Månedscup oktober
+LOCATION:Klubblokalet
+DESCRIPTION:Teller i klubbrankingen.
+END:VEVENT
+BEGIN:VEVENT
+UID:mnd-nov-2027@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;TZID=Europe/Oslo:20271120T120000
+DTEND;TZID=Europe/Oslo:20271120T160000
+SUMMARY:Månedscup november
+LOCATION:Klubblokalet
+DESCRIPTION:Teller i klubbrankingen.
+END:VEVENT
+BEGIN:VEVENT
+UID:julecup-2027@ardal-dartklubb
+DTSTAMP:20261204T232511Z
+DTSTART;TZID=Europe/Oslo:20271211T120000
+DTEND;TZID=Europe/Oslo:20271211T160000
+SUMMARY:Julecup 2027
+LOCATION:Klubblokalet
+DESCRIPTION:Sesongavslutning med premieutdeling for klubbrankingen.
+END:VEVENT
+END:VCALENDAR
